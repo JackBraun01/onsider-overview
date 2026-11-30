@@ -9,6 +9,25 @@ Onsider is a job-search assistant for people looking for work. It is in private 
 - **Your own career email address.** Job alerts and replies from employers arrive in one inbox, sorted, and update your tracker.
 - **A shareable profile and tracker.** A profile page you choose to share, plus a simple board for every application.
 
+## Screenshots
+
+*Taken from the v0.9.4 test build with a made-up person, "Sam Taylor". No real user data is shown.*
+
+**1. Choosing your career email address**
+![Choosing a career address](screenshots/1-career-address.png)
+
+**2. Checking what Onsider read from your CV**
+![Checking the imported CV](screenshots/2-cv-check.png)
+
+**3. Before anything is kept: what was found and what changed, and why**
+![Finish step: what Onsider changed](screenshots/3-what-changed.png)
+
+**4. The CV editor with suggested fixes, most important first**
+![CV editor and Fix panel](screenshots/4-cv-editor.png)
+
+**5. The shareable profile, as an employer would see it**
+![Public profile view](screenshots/5-profile.png)
+
 ## My role
 
 I came up with the idea, designed the product and run it day to day. The code is written by AI coding agents that I direct and supervise: I set the brief, review every change, test each release by hand, approve it and deploy it. I also handle the server, security, backups and costs myself.
