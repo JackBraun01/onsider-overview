@@ -1,5 +1,10 @@
 # Onsider: a job-search web app I founded and run
 
+> **At a glance**
+> - A live web app I founded and run, in private beta in the UK
+> - Runs on Linux (Ubuntu), Docker, PostgreSQL, nginx and Cloudflare Tunnel
+> - Per-user encryption, encrypted backups with tested restores, and scripted releases with a rehearsed rollback
+
 ## What it is
 
 Onsider is a job-search assistant for people looking for work. It is in private beta in the UK.
